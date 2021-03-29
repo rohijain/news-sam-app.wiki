@@ -11,3 +11,14 @@
 1. Scalable and serverless
 2. Should be able to handle peak loads and unpredictable traffic.
 
+# Tech Stack
+## Backend
+1. Lambda: For event-based serverless execution.
+2. API Gateway: For exposing Rest APIs.
+3. DynamoDb: Scalable serverless DB to store NewsItems.
+## Pipeline
+1. GitBucket: Code source
+2. CodePipeline: To build and deploy the code.
+3. Secret Manager: To store secrets and passwords
+4. S3: To store build objects.
+
