@@ -18,7 +18,7 @@
 3. **DynamoDb**: Scalable serverless DB to store NewsItems.
 
 ## Frontend 
-{https://github.com/rohijain/NewsWebsite09}
+https://github.com/rohijain/NewsWebsite09
 1. S3 static website.
 
 ## Pipeline
