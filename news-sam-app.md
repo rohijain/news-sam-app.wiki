@@ -13,12 +13,12 @@
 
 # Tech Stack
 ## Backend
-1. Lambda: For event-based serverless execution.
-2. API Gateway: For exposing Rest APIs.
-3. DynamoDb: Scalable serverless DB to store NewsItems.
+1. **Lambda**: For event-based serverless execution.
+2. **API Gateway**: For exposing Rest APIs.
+3. **DynamoDb**: Scalable serverless DB to store NewsItems.
 ## Pipeline
-1. GitBucket: Code source
-2. CodePipeline: To build and deploy the code.
-3. Secret Manager: To store secrets and passwords
-4. S3: To store build objects.
+1. **GitBucket**: Code source
+2. **CodePipeline**: To build and deploy the code.
+3. **Secret Manager**: To store secrets and passwords
+4. **S3**: To store build objects.
 
